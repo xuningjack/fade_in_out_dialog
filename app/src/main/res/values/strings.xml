@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">淡入淡出对话框</string>
+    <string name="home_title">淡入淡出对话框</string>
+    <string name="home_body">点击按钮后，面板以淡入出现。点击空白处或使用系统返回时，会先播放淡出，动画结束后再关闭。</string>
+    <string name="show_dialog">显示对话框</string>
+    <string name="panel_title">操作面板</string>
+    <string name="panel_hint">点击空白处或返回键关闭</string>
+    <string name="dialog_scrim">关闭对话框</string>
+    <string name="status_prefix">动画状态：%1$s</string>
+    <string name="status_idle">等待打开</string>
+    <string name="status_enter_start">淡入开始</string>
+    <string name="status_enter_end">淡入结束</string>
+    <string name="status_exit_start">淡出开始</string>
+    <string name="status_exit_end">淡出结束</string>
+</resources>
